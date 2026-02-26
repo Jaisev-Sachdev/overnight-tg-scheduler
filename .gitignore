@@ -1,0 +1,20 @@
+# Config and data (contains secrets!)
+~/.tg-scheduler/
+config.json
+queue.json
+*.pid
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+*.egg
+
+# Editor
+.DS_Store
+.idea/
+.vscode/

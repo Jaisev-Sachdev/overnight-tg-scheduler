@@ -1,0 +1,3 @@
+arrow>=1.2
+click>=8.0
+requests>=2.28
